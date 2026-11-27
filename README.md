@@ -1,2 +1,31 @@
-# Master-thesis-project-generative-app
-The iOS Gemine Project explores the integration of Generative AI into mobile app development, focusing on creating intelligent, adaptive applications for iOS. The project leverages cutting-edge AI models to enhance user experience through personalized content generation, predictive assistance, and context-aware recommendations. Its core objective is to demonstrate how generative AI can transform mobile app functionality by enabling dynamic, real-time interactions. The thesis emphasizes AI-driven app design, seamless integration of generative models, and ethical AI deployment, providing a blueprint for the next generation of intelligent iOS applications.
+# Chat with Gemini for iOS
+
+## Overview
+
+iOS generative-AI thesis project snapshot with a nested ChatWithGemini Xcode project.
+
+## Project location
+
+Start in `ChatWithGemini_ProjectSourceCode/`. The Xcode project is `ChatWithGemini.xcodeproj`.
+
+## Local setup
+
+1. Clone the repository on macOS and open the project or workspace in Xcode.
+2. Review deployment targets, dependency configuration, and signing settings.
+3. Configure your own development team and any required backend services.
+4. Build for a compatible simulator or physical device.
+
+Review the Gemini service configuration and supply your own credentials locally. This documentation does not establish a validated thesis result.
+
+## Status
+
+This repository preserves an imported project snapshot. The documentation cleanup does not claim a passing build, active backend, or verified device behavior. Retain original credits and licenses in the nested source.
+
+## Committed files
+
+- `ChatWithGemini_ProjectSourceCode`/
+- `LICENSE`
+
+## License
+
+MIT. See [LICENSE](LICENSE).
